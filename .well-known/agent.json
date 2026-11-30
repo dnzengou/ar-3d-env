@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1",
+  "name": "Innoplaya Makerspace",
+  "description": "Open A-Frame makerspace: a walkable 3D and VR template with swappable meshes.",
+  "url": "https://dnzengou.github.io/ar-3d-env/",
+  "contact": "https://github.com/dnzengou/ar-3d-env",
+  "license": "CC-BY-4.0",
+  "provider": {
+    "name": "dnzengou",
+    "url": "https://github.com/dnzengou"
+  },
+  "capabilities": [
+    {
+      "id": "describe_scene",
+      "description": "Return a text description of the scene, its points of interest, and controls.",
+      "method": "GET",
+      "endpoint": "/llms.txt"
+    },
+    {
+      "id": "render_scene",
+      "description": "Open the walkable makerspace in the browser.",
+      "method": "GET",
+      "endpoint": "/"
+    }
+  ],
+  "content_types": ["text/html", "model/gltf+json", "model/gltf-binary"],
+  "disallowed_uses": [
+    "Presenting scene content as a representation of a specific real-world location"
+  ]
+}
