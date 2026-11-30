@@ -1,16 +1,16 @@
 {
   "schema_version": "v1",
-  "name_for_human": "Innoplaya Makerspace",
-  "name_for_model": "innoplaya_makerspace",
-  "description_for_human": "Walk around an open-source 3D makerspace in your browser.",
-  "description_for_model": "Agent-facing manifest for a walkable 3D/VR makerspace built with A-Frame. Use /llms.txt for the scene description and controls. Points of interest are described there.",
+  "name_for_human": "Open 3D Studio",
+  "name_for_model": "open_3d_studio",
+  "description_for_human": "Walk around an open-source 3D studio in your browser.",
+  "description_for_model": "Agent-facing manifest for a walkable 3D/VR studio built with A-Frame. Use /llms.txt for the scene description and controls. Points of interest are described there.",
   "auth": { "type": "none" },
   "api": {
     "type": "openapi",
     "url": "https://dnzengou.github.io/ar-3d-env/.well-known/agent.json",
     "is_user_authenticated": false
   },
-  "logo_url": "https://dnzengou.github.io/ar-3d-env/assets/img/innoplaya.png",
+  "logo_url": "https://dnzengou.github.io/ar-3d-env/",
   "contact_email": "noreply@example.com",
   "legal_info_url": "https://creativecommons.org/licenses/by/4.0/"
 }

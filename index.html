@@ -7,19 +7,18 @@
   <meta name="theme-color" content="#0b1020">
   <meta name="color-scheme" content="light dark">
 
-  <title>Innoplaya Makerspace — a walkable 3D &amp; VR environment</title>
-  <meta name="description" content="Step into Innoplaya, an open-source A-Frame makerspace you can explore in your browser or in VR. Furniture, screens, and interactive points of interest you can walk around.">
+  <title>Open 3D Studio — a walkable 3D &amp; VR environment</title>
+  <meta name="description" content="Step into an open-source, walkable 3D studio you can explore in your browser and in VR. A reusable template for virtual spaces, labs, and classrooms.">
   <link rel="canonical" href="https://dnzengou.github.io/ar-3d-env/">
 
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Innoplaya Makerspace">
-  <meta property="og:title" content="Innoplaya Makerspace — walkable 3D &amp; VR space">
+  <meta property="og:site_name" content="Open 3D Studio">
+  <meta property="og:title" content="Open 3D Studio — walkable 3D &amp; VR space">
   <meta property="og:description" content="A free, open, WebXR-ready 3D environment you can explore from the browser.">
-  <meta property="og:image" content="./assets/img/innoplaya.png">
   <meta property="og:url" content="https://dnzengou.github.io/ar-3d-env/">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="./assets/img/innoplaya.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='78' font-size='88'%3E%E2%97%89%3C/text%3E%3C/svg%3E">
   <link rel="manifest" href="./manifest.webmanifest">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,21 +36,20 @@
     "@graph": [
       {
         "@type": "WebApplication",
-        "name": "Innoplaya Makerspace",
+        "name": "Open 3D Studio",
         "applicationCategory": "EducationalApplication",
         "operatingSystem": "Any",
         "browserRequirements": "Requires WebGL. VR requires a WebXR-capable headset or browser.",
-        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-        "audience": {"@type": "Audience", "audienceType": "Students, educators, makers"}
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
       },
       {
         "@type": "VirtualLocation",
-        "name": "Innoplaya Makerspace (virtual)",
-        "description": "A walkable 3D makerspace with desks, screens, seating, and points of interest."
+        "name": "Open 3D Studio (virtual)",
+        "description": "A walkable 3D studio with desks, screens, and seating."
       },
       {
         "@type": "CreativeWork",
-        "name": "Innoplaya scene",
+        "name": "Open 3D Studio scene",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "encodingFormat": "model/gltf+json"
       }
@@ -66,10 +64,9 @@
   <header class="topbar">
     <div class="brand">
       <span class="logo" aria-hidden="true">◉</span>
-      <strong>Innoplaya Makerspace</strong>
+      <strong>Open 3D Studio</strong>
     </div>
     <nav class="top-actions" aria-label="Primary">
-      <button id="help-btn" class="btn ghost" type="button">Guide</button>
       <button id="ai-btn" class="btn primary" type="button" aria-expanded="false" aria-controls="ai-panel">Ask the guide</button>
     </nav>
   </header>
@@ -89,15 +86,12 @@
       <a-assets timeout="15000">
         <img id="golv" src="assets/img/golv2.jpg">
         <img id="vagg" src="assets/img/Resurs-8.jpg">
-        <img id="logga" src="assets/img/innoplaya.png">
         <img id="svartvagg" src="assets/img/svart%20v%C3%A4gg-8.png">
         <img id="tak" src="assets/img/enkel-tak-100.jpg">
-        <img id="floj" src="assets/img/flojeln.jpg">
 
         <a-asset-item id="skap" src="assets/sk%C3%A5p2.gltf"></a-asset-item>
         <a-asset-item id="tv" src="assets/skarm.gltf"></a-asset-item>
         <a-asset-item id="makerspace" src="assets/makerspace4.gltf"></a-asset-item>
-        <a-asset-item id="logga3d" src="assets/logga.gltf"></a-asset-item>
         <a-asset-item id="skrivbord" src="assets/skrivbord.gltf"></a-asset-item>
         <a-asset-item id="soffa" src="assets/couch1.gltf"></a-asset-item>
         <a-asset-item id="fatolj" src="assets/couch2.gltf"></a-asset-item>
@@ -108,7 +102,6 @@
       </a-assets>
 
       <a-sky color="#edfcff"></a-sky>
-      <a-image src="#floj" rotation="0 90 0" position="7.864 1.233 0" height="20" width="20"></a-image>
 
       <!-- Room shell -->
       <a-box scale="6 1 10" position="-0.5 4.2 0" src="#tak"></a-box>
@@ -138,7 +131,6 @@
       <a-entity gltf-model="#makerspace" scale="0.6 0.6 0.6" rotation="0 180 0" position="2.837 0.178 -0.042"></a-entity>
 
       <a-plane position="0 2 4.971" rotation="0 -180 90" width="4" height="7" src="#svartvagg"></a-plane>
-      <a-entity gltf-model="#logga3d" scale="9 9 9" position="-0.049 1.559 4.959" rotation="0 90 0"></a-entity>
       <a-plane position="0 2 -4.983" rotation="0 0 90" width="4" height="7" src="#vagg"></a-plane>
 
       <a-entity gltf-model="#skrivbord" scale="0.6 0.6 0.6" position="1.423 0.093 3.376" rotation="0 0 0"></a-entity>
@@ -158,18 +150,14 @@
         class="clickable"
         data-poi-title="Astronaut model"
         data-poi-body="A sample rigged GLB — try adding your own at assets/ and swap the asset id."></a-entity>
-      <a-entity id="poi-logo" position="-0.05 3.0 4.8"
-        class="clickable"
-        data-poi-title="Innoplaya logo"
-        data-poi-body="This is the backdrop logo. Replace it with your own brand via assets/img/innoplaya.png and assets/logga.gltf."></a-entity>
       <a-entity id="poi-makerspace" position="2.8 1.4 -0.04"
         class="clickable"
         data-poi-title="Workbench cluster"
-        data-poi-body="The makerspace mesh — swap in your own tools or workbench with assets/makerspace4.gltf."></a-entity>
+        data-poi-body="The workbench mesh — swap in your own tools or furniture with assets/makerspace4.gltf."></a-entity>
 
       <a-dodecahedron color="#768c94" radius="7" rotation="-30.830 35 0.510" position="1.073 -5.379 -6.076"></a-dodecahedron>
 
-      <!-- Player rig: walk with WASD, look with mouse / drag, teleport gated to the floor -->
+      <!-- Player rig: walk with WASD, look with mouse / drag -->
       <a-entity id="rig" position="0 0 3.2" movement-controls="speed: 0.12; fly: false">
         <a-entity camera look-controls wasd-controls="acceleration: 25" position="0 1.6 0"
                   cursor="rayOrigin: mouse" raycaster="objects: .clickable"></a-entity>
@@ -193,17 +181,6 @@
       <button class="btn primary" type="submit">Ask</button>
     </form>
   </aside>
-
-  <div id="tour" class="tour" hidden>
-    <div class="tour-card">
-      <h2 id="tour-title">Welcome</h2>
-      <p id="tour-body"></p>
-      <div class="tour-nav">
-        <button id="tour-skip" class="btn ghost" type="button">Skip</button>
-        <button id="tour-next" class="btn primary" type="button">Next</button>
-      </div>
-    </div>
-  </div>
 
   <div id="poi-popup" class="poi-popup" hidden>
     <strong id="poi-title"></strong>
