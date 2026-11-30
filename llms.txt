@@ -1,21 +1,21 @@
-# Innoplaya Makerspace
+# Open 3D Studio
 
-> A walkable, open-source A-Frame makerspace you can explore in the browser or in VR.
-> Built as a reusable template for virtual workspaces, labs, and brand spaces.
+> A walkable, open-source 3D studio built with A-Frame.
+> Explore it in your browser or in VR. Use it as a reusable template for
+> virtual workspaces, labs, and classrooms.
 
 ## Overview
 
 - Site: https://dnzengou.github.io/ar-3d-env/
 - Type: WebApplication / VirtualLocation
 - Framework: A-Frame 1.5 + aframe-extras (movement-controls)
-- Rendering: WebGL; WebXR for VR; AR Quick Look via the sibling model-viewer project
+- Rendering: WebGL; WebXR for VR
 - License: CC BY 4.0 for scene content; third-party meshes keep their own licenses
 
 ## Points of interest
 
 - Astronaut model — rigged GLB sample
-- Innoplaya logo wall — scene backdrop
-- Workbench cluster — the makerspace mesh
+- Workbench cluster — a sample work-area mesh
 
 ## Controls
 
@@ -38,7 +38,8 @@
 
 ## Not allowed
 
-- Presenting scene outputs as authoritative information about a specific real-world location.
+- Presenting scene outputs as a representation of a specific real-world location,
+  organization, or person.
 
 ## Contact
 

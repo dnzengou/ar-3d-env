@@ -135,18 +135,6 @@ a-scene {
 #ai-input { flex: 1; padding: 0.55rem 0.8rem; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--fg); font: inherit; }
 #ai-input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 
-/* Tour */
-.tour {
-  position: fixed; inset: 0;
-  background: rgba(10, 15, 40, 0.55);
-  display: flex; align-items: center; justify-content: center;
-  padding: 1rem; z-index: 50;
-}
-.tour-card { background: var(--surface); max-width: 420px; width: 100%; padding: 1.4rem; border-radius: var(--radius); box-shadow: var(--shadow); }
-.tour-card h2 { margin: 0 0 0.4rem; font-size: 1.15rem; }
-.tour-card p { margin: 0 0 1rem; color: var(--muted); }
-.tour-nav { display: flex; justify-content: space-between; gap: 0.5rem; }
-
 /* POI popup */
 .poi-popup {
   position: fixed; left: 50%; bottom: 1.2rem;
